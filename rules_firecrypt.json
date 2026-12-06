@@ -277,6 +277,30 @@
           }
         }
       },
+      "postponedSync": {
+        "ping": {
+          ".encrypt": {
+            "key": ""
+          }
+        },
+        "$taskKey": {
+          "target": {
+            "owner": {
+              ".encrypt": {
+                "value": "#"
+              }
+            },
+            "repo": {
+              ".encrypt": {
+                "value": "#"
+              }
+            }
+          },
+          ".encrypt": {
+            "key": ""
+          }
+        }
+      },
       "githubRenames": {
         "$identityKey": {
           "source": {
